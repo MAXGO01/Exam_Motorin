@@ -19,7 +19,7 @@ HTML_TEMPLATE = """
     {% if error %}
         <p style="color: red;"><b>Помилка:</b> {{ error }}</p>
     {% endif %}
-    <hr><small>Виконав: Моторін Максим Сергійович</small>
+    <hr><small>Виконав: Моторін Максим </small>
 </body>
 </html>
 """
